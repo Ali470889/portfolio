@@ -93,7 +93,7 @@ export default function RootLayout({
       </head>
       <body className="antialiased bg-[#0A0A0C] text-[#F5F5F5] min-h-screen selection:bg-blue-500/30 selection:text-white">
         <Navbar />
-        <main className="relative z-10">{children}</main>
+        <main className="">{children}</main>
         <Footer />
       </body>
     </html>
